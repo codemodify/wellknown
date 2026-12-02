@@ -1,0 +1,28 @@
+{
+	"kind": "appkatalog/publisher",
+	"schema": 1,
+	"publisher": "codemodify.net",
+	"name": {
+		"en": "codemodify"
+	},
+	"url": "https://codemodify.net",
+	"keys": [
+		{
+			"id": "cb99376a049cca13",
+			"public": "ed25519:0-92HsDmOIMe6sc-VjMZtEx9yvghauKGKkE4FFIZkFQ",
+			"added": "2026-12-01T18:29:31Z"
+		}
+	],
+	"rotations": [],
+	"revoked": [],
+	"registries": [
+		{
+			"id": "codemodify.net",
+			"url": "https://codemodify.net/appkatalog/registry/",
+			"root": "2db7856382dbc38f:ed25519:K-ZrToyISRrPfX_SDIuANa9IORD_mpguqr2T0kVRzFE"
+		}
+	],
+	"also": [
+		"github.com/codemodify"
+	]
+}
